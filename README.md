@@ -14,6 +14,15 @@
 | [tishe-server-datapack.zip](https://github.com/cola129/tishe/raw/main/skachat/tishe-server-datapack.zip) | Обычный сервер: в папку `world/datapacks` |
 | [tishe-server-resourcepack.zip](https://github.com/cola129/tishe/raw/main/skachat/tishe-server-resourcepack.zip) | Обычный сервер: ресурспак для игроков |
 
+## Что нового в 3.1.1
+
+- Монстров стало намного меньше: появляются в темноте, как обычные мобы, и не толпой
+- Тихий приходит раз в 20–40 минут, а не каждые 10
+- После смерти дневник и камера остаются, а у точки возрождения никто не караулит
+- В особняке все двери закрыты, под домом есть фундамент
+- Камера снимает только того, кто в кадре
+- Телефон звонит тише и замолкает, когда берёшь трубку
+
 ## Как поставить
 
 **Fabric.** Поставь [Fabric](https://fabricmc.net/use/) и [Fabric API](https://modrinth.com/mod/fabric-api), потом положи `tishe.jar` в папку `mods`. Если играешь на сервере, мод нужен и на сервере, и у каждого игрока.
