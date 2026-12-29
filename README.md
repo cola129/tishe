@@ -2,7 +2,7 @@
 
 ![ТИШЕ](kartinki/v-igre.jpg)
 
-Хоррор-мод для Minecraft 1.21.5–1.21.11. Тихий почти ничего не видит, но слышит каждый твой шаг. И он не один.
+Хоррор-мод для Minecraft 1.21.5–1.21.11 на русском и английском. Тихий почти ничего не видит, но слышит каждый твой шаг. И он не один.
 
 ## Скачать
 
@@ -13,6 +13,15 @@
 | [tishe.jar](https://github.com/cola129/tishe/raw/main/skachat/tishe.jar) | Одиночная игра или сервер на Fabric |
 | [tishe-server-datapack.zip](https://github.com/cola129/tishe/raw/main/skachat/tishe-server-datapack.zip) | Обычный сервер: в папку `world/datapacks` |
 | [tishe-server-resourcepack.zip](https://github.com/cola129/tishe/raw/main/skachat/tishe-server-resourcepack.zip) | Обычный сервер: ресурспак для игроков |
+
+## Что нового в 3.2.0
+
+- Английский язык: русским игрокам мод показывается на русском, всем остальным на английском
+- Книга рецептов, достижения, торговля, маяк и всплывающие окна теперь в стиле мода
+- Предметы в инвентаре видны целиком: раньше у 55 штук обрезался край
+- Звания легче: 5, 15, 30, 45 и 60 монстров вместо 10–200
+- Новые рецепты открываются и у тех, кто начал играть на старой версии
+- Фото в дневнике пересняты, головы больше не срезаны
 
 ## Что нового в 3.1.4
 
@@ -47,8 +56,10 @@
 
 ```
 resource-pack=https://raw.githubusercontent.com/cola129/tishe/main/skachat/tishe-server-resourcepack.zip
-resource-pack-sha1=9c70ad794247fbfcfedb37b567f43bbb63f5e6eb
+resource-pack-sha1=8285d60a5e83479bc2751777fe92658afd596ef0
 ```
+
+При обновлении мода замени строку `resource-pack-sha1` на новую с этой страницы.
 
 ## Что внутри
 
